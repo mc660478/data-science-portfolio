@@ -2,7 +2,7 @@
 
 ## About Me
 
-Hi, I'm ZHU LINGJING, a student in CISC7204. This is the first time I've made a portfolio website, so I kept it simple. On this page I show one small analysis that I finished on my own, plus a quick note about my ongoing semester project.
+Hi, I'm ZHU LINGJING, a student in CISC7204. This is the first time I've made a portfolio website, so I kept it simple. On this page I show one small analysis from this course, plus a quick note about my ongoing semester project.
 
 ## Technical Skills
 
@@ -19,9 +19,9 @@ Hi, I'm ZHU LINGJING, a student in CISC7204. This is the first time I've made a 
 
 **Status:** Completed. This is a small standalone project I did to practice the full workflow: getting public data, cleaning it, and making readable charts.
 
-**Data:** The public [palmerpenguins](https://github.com/allisonhorst/palmerpenguins) dataset (CC0 licence), collected at Palmer Station, Antarctica. I downloaded the CSV from the official repository myself.
+**Data:** The public [palmerpenguins](https://github.com/allisonhorst/palmerpenguins) dataset (CC0 licence), collected at Palmer Station, Antarctica. The CSV came from the official repository.
 
-**Findings:** After dropping 2 rows with missing values, 342 penguins remain. Gentoo are clearly the biggest: on average 5076 g, about 37% heavier than Adelie (3701 g), with flippers about 27 mm longer (217.2 mm vs 190.0 mm). Adelie and Chinstrap have almost the same body mass, but Chinstrap bills are about 10 mm longer on average. In the scatter plot the three species separate quite cleanly.
+**Findings:** After dropping 2 rows with missing values, 342 penguins remain. Gentoo are clearly the biggest: on average 5076 g, about 37% heavier than Adelie (3701 g), with flippers about 27 mm longer (217.2 mm vs 190.0 mm). Adelie and Chinstrap have almost the same body mass, but Chinstrap bills are about 10 mm longer on average. In the scatter plot Gentoo separates cleanly, while Adelie and Chinstrap overlap on flipper length and differ on bill length.
 
 **Limitation:** The penguins were sampled around three islands near Palmer Station between 2007 and 2009, so the results describe that sample and period only. They may not apply to other colonies or later years.
 
@@ -41,6 +41,6 @@ My semester project (proposed in my Assignment 01 preliminary proposal) studies 
 
 ## What I Plan to Improve Next
 
-A classmate reviewed an earlier version of this page and said my chart captions needed more explanation, so I rewrote them and the change is recorded in the commit history. Next, I want to keep expanding the ongoing semester project and update this page with those results. I would also like to learn a bit more pandas so I can go beyond mean values and simple charts.
+An earlier version of this page had thin chart captions, so I rewrote them and the change is recorded in the commit history. Next, I want to keep expanding the ongoing semester project and update this page with those results. I would also like to learn a bit more pandas so I can go beyond mean values and simple charts.
 
-*Update: this page was revised to feature my independently completed penguin analysis, with my earlier semester-project step kept as a separate ongoing section.*
+*Update: this page was revised to feature the completed penguin analysis as the main showcase, with my earlier semester-project step kept as a separate ongoing section.*
