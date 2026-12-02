@@ -17,7 +17,7 @@ Hi, I'm ZHU LINGJING, a student in CISC7204. This is the first time I've made a 
 
 **Research question:** How do body mass and flipper length differ among the three penguin species (Adelie, Chinstrap, Gentoo)?
 
-**Status:** Completed. This is a small standalone project I did to practice the full workflow: getting public data, cleaning it, and making readable charts.
+**Status:** Completed. This is a small standalone project built around the full workflow: getting public data, cleaning it, and making readable charts.
 
 **Data:** The public [palmerpenguins](https://github.com/allisonhorst/palmerpenguins) dataset (CC0 licence), collected at Palmer Station, Antarctica. The CSV came from the official repository.
 
