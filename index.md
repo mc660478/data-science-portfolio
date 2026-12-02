@@ -2,7 +2,7 @@
 
 ## About Me
 
-Hi, I'm ZHU LINGJING, a student in CISC7204. This is the first time I've made a portfolio website, so I kept it simple. For my project I used Python in Jupyter Notebook to look at official statistics about Macao's housing market, and I put the charts and notes here so that anyone can see what I found and how I got there.
+Hi, I'm ZHU LINGJING, a student in CISC7204. This is the first time I've made a portfolio website, so I kept it simple. On this page I show one small analysis that I finished on my own, plus a quick note about my ongoing semester project.
 
 ## Technical Skills
 
@@ -13,28 +13,34 @@ Hi, I'm ZHU LINGJING, a student in CISC7204. This is the first time I've made a 
 
 ## Project Showcase
 
-### Macao Residential Property Price Index: Q3 Comparison, 2020–2025
+### Penguin Measurements: Comparing Three Antarctic Species
 
-**Research question:** How did Macao's overall residential property price index change between the third quarters of 2020 and 2025?
+**Research question:** How do body mass and flipper length differ among the three penguin species (Adelie, Chinstrap, Gentoo)?
 
-**Status:** Ongoing. This is the first step of my semester project, which was proposed in my Assignment 01 preliminary proposal.
+**Status:** Completed. This is a small standalone project I did to practice the full workflow: getting public data, cleaning it, and making readable charts.
 
-**Findings:** The index barely moved from Q3 2020 (269.0) to Q3 2021 (269.3), and after that it went down in every later third-quarter observation, ending at 191.6 in Q3 2025. That is about 28.8% below the Q3 2020 level. I want to be careful with this claim: it only describes the index itself. It does not explain why prices fell, and on its own it says nothing about whether housing in Macao is affordable.
+**Data:** The public [palmerpenguins](https://github.com/allisonhorst/palmerpenguins) dataset (CC0 licence), collected at Palmer Station, Antarctica. I downloaded the CSV from the official repository myself.
 
-**Limitation:** The dataset has only six numbers. I did not use income, mortgage cost, or individual transaction prices, so this analysis cannot measure affordability directly.
+**Findings:** After dropping 2 rows with missing values, 342 penguins remain. Gentoo are clearly the biggest: on average 5076 g, about 37% heavier than Adelie (3701 g), with flippers about 27 mm longer (217.2 mm vs 190.0 mm). Adelie and Chinstrap have almost the same body mass, but Chinstrap bills are about 10 mm longer on average. In the scatter plot the three species separate quite cleanly.
 
-![Macao residential property price index trend](figures/property_price_index_trend.png)
+**Limitation:** The penguins were sampled around three islands near Palmer Station between 2007 and 2009, so the results describe that sample and period only. They may not apply to other colonies or later years.
 
-This chart shows the level of the index. The drop after 2021 is easy to miss if you only read the numbers in a table, but it is obvious here.
+![Body mass by species](figures/body_mass_boxplot.png)
 
-![Year-on-year percentage change of the Q3 index](figures/q3_year_on_year_change.png)
+The boxplot shows the size gap: the whole Gentoo box sits above the other two species, and Adelie and Chinstrap overlap a lot.
 
-This second chart shows the percentage change between each pair of third quarters. It makes the pattern clearer: almost no change at first, then steady declines.
+![Bill length vs flipper length](figures/bill_vs_flipper_scatter.png)
 
-*Update: a classmate read my first draft and said the trend chart needed more explanation. I rewrote the chart captions and added this year-on-year chart, so the page now shows both the level and the pace of the decline. The change is recorded in the commit history.*
+The scatter plot separates the species more clearly than the numbers in a table do: Gentoo points sit in the upper right, Chinstrap points have long bills but small bodies.
 
 **Project repository:** [data-science-project](https://github.com/mc660478/data-science-project)
 
+## Also Ongoing: My Semester Project
+
+My semester project (proposed in my Assignment 01 preliminary proposal) studies Macao's housing market using DSEC statistics. My first small step was comparing the residential property price index in Q3 2020–2025, which showed the index falling about 28.8% over that period. That earlier analysis now lives in the `semester-project-macao/` folder of the same repository. I will update this page as the project moves forward.
+
 ## What I Plan to Improve Next
 
-My semester project proposal plans to compare housing prices with employment earnings using DSEC data. As that project moves forward I will update this page with the new results. I would also like to redo the analysis on the full monthly index series instead of just six Q3 values, if the official data allows it.
+A classmate reviewed an earlier version of this page and said my chart captions needed more explanation, so I rewrote them and the change is recorded in the commit history. Next, I want to keep expanding the ongoing semester project and update this page with those results. I would also like to learn a bit more pandas so I can go beyond mean values and simple charts.
+
+*Update: this page was revised to feature my independently completed penguin analysis, with my earlier semester-project step kept as a separate ongoing section.*
