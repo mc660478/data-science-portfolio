@@ -15,7 +15,7 @@ Hi, I'm ZHU LINGJING, a student in CISC7204. This is the first time I've made a 
 
 ### Penguin Measurements: Comparing Three Antarctic Species
 
-**Research question:** How do body mass and flipper length differ among the three penguin species (Adelie, Chinstrap, Gentoo)?
+**Research question:** How do body mass, flipper length and bill length differ among the three penguin species (Adelie, Chinstrap, Gentoo)?
 
 **Status:** Completed. This is a small standalone project built around the full workflow: getting public data, cleaning it, and making readable charts.
 
@@ -41,6 +41,6 @@ My semester project (proposed in my Assignment 01 preliminary proposal) studies 
 
 ## What I Plan to Improve Next
 
-A classmate read an earlier version and said one of my charts needed a clearer explanation, so I rewrote the chart captions; the change is in commit [dc78aff](https://github.com/mc660478/data-science-portfolio/commit/dc78aff). Next, I want to keep expanding the ongoing semester project and update this page with those results. I would also like to learn a bit more pandas so I can go beyond mean values and simple charts.
+A classmate read an earlier version and said the line chart in my semester project needed a clearer explanation, so I rewrote that section; the change is in commit [dc78aff](https://github.com/mc660478/data-science-portfolio/commit/dc78aff). Next, I want to keep expanding the ongoing semester project and update this page with those results. I would also like to learn a bit more pandas so I can go beyond mean values and simple charts.
 
 *Update: this page was revised to feature the completed penguin analysis as the main showcase, with my earlier semester-project step kept as a separate ongoing section.*
